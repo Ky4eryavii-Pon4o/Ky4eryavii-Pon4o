@@ -33,8 +33,8 @@
                                     <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -225,14 +225,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="281.41707960615224" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="281.41707960615224" y="0" width="70.24518952313534" height="8" fill="#c6538c"/>
-                    <rect mask="url(#languages-bar)" x="351.6622691292876" y="0" width="43.81363022073492" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="395.4758993500225" y="0" width="40.85591093377952" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="436.331810283802" y="0" width="9.77733444880623" height="8" fill="#083fa1"/>
-                    <rect mask="url(#languages-bar)" x="446.10914473260823" y="0" width="5.48490893879915" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="451.5940536714074" y="0" width="4.506081472424223" height="8" fill="#292929"/>
-                    <rect mask="url(#languages-bar)" x="456.10013514383155" y="0" width="3.899864856168351" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="281.41432370687784" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="281.41432370687784" y="0" width="70.24450161653384" height="8" fill="#c6538c"/>
+                    <rect mask="url(#languages-bar)" x="351.6588253234117" y="0" width="43.813201156685565" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="395.47202648009727" y="0" width="40.855510834484" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="436.3275373145813" y="0" width="9.775308092741897" height="8" fill="#083fa1"/>
+                    <rect mask="url(#languages-bar)" x="446.10284540732323" y="0" width="5.484855225440367" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="451.5877006327636" y="0" width="4.512472702192638" height="8" fill="#292929"/>
+                    <rect mask="url(#languages-bar)" x="456.1001733349562" y="0" width="3.8998266650438373" height="8" fill="#89e051"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -307,8 +307,8 @@
                         <div class="category column">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge high">
                                 <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="325.71 329"/>
-                                <text x="60" y="60" dominant-baseline="central">99</text>
+                                <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="322.42 329"/>
+                                <text x="60" y="60" dominant-baseline="central">98</text>
                             </svg>
                             <span class="title">Performance</span>
                         </div>
@@ -455,7 +455,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 9 Dec 2026, 01:56:19 (timezone Europe/Kiev) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 9 Dec 2026, 12:22:25 (timezone Europe/Kiev) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
