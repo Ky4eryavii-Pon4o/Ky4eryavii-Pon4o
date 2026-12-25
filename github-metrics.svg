@@ -225,14 +225,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="281.409599433698" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="281.409599433698" y="0" width="70.24332237941951" height="8" fill="#c6538c"/>
-                    <rect mask="url(#languages-bar)" x="351.65292181311753" y="0" width="43.812465637866126" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="395.46538745098366" y="0" width="40.85482496820847" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="436.32021241919216" y="0" width="9.777718088507065" height="8" fill="#083fa1"/>
-                    <rect mask="url(#languages-bar)" x="446.0979305076992" y="0" width="5.484763147844261" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="451.5826936555435" y="0" width="4.51754514817162" height="8" fill="#292929"/>
-                    <rect mask="url(#languages-bar)" x="456.1002388037151" y="0" width="3.899761196284903" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="281.4174733104549" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="281.4174733104549" y="0" width="70.24528779660685" height="8" fill="#c6538c"/>
+                    <rect mask="url(#languages-bar)" x="351.6627611070618" y="0" width="43.81369151628513" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="395.47645262334686" y="0" width="40.85596809146144" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="436.33242071480834" y="0" width="9.77734812735995" height="8" fill="#083fa1"/>
+                    <rect mask="url(#languages-bar)" x="446.10976884216825" y="0" width="5.484916612222" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="451.5946854543903" y="0" width="4.505444233505364" height="8" fill="#292929"/>
+                    <rect mask="url(#languages-bar)" x="456.1001296878956" y="0" width="3.899870312104343" height="8" fill="#89e051"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -307,8 +307,8 @@
                         <div class="category column">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge high">
                                 <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="325.71 329"/>
-                                <text x="60" y="60" dominant-baseline="central">99</text>
+                                <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="322.42 329"/>
+                                <text x="60" y="60" dominant-baseline="central">98</text>
                             </svg>
                             <span class="title">Performance</span>
                         </div>
@@ -374,7 +374,7 @@
                         </svg>
                     </div>
                     <div class="field">
-                        <div class="audit text">0</div>
+                        <div class="audit text">0.01</div>
                         <svg xmlns="http://www.w3.org/2000/svg" class="audit high" viewBox="0 0 16 16" width="16" height="16">
                             <path fill-rule="evenodd" d="M1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0zM0 8a8 8 0 1116 0A8 8 0 010 8zm11.78-1.72a.75.75 0 00-1.06-1.06L6.75 9.19 5.28 7.72a.75.75 0 00-1.06 1.06l2 2a.75.75 0 001.06 0l4.5-4.5z"/>
                         </svg>
@@ -416,7 +416,7 @@
                         </svg>
                     </div>
                     <div class="field">
-                        <div class="audit text">0</div>
+                        <div class="audit text">0.01</div>
                         <svg xmlns="http://www.w3.org/2000/svg" class="audit high" viewBox="0 0 16 16" width="16" height="16">
                             <path fill-rule="evenodd" d="M1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0zM0 8a8 8 0 1116 0A8 8 0 010 8zm11.78-1.72a.75.75 0 00-1.06-1.06L6.75 9.19 5.28 7.72a.75.75 0 00-1.06 1.06l2 2a.75.75 0 001.06 0l4.5-4.5z"/>
                         </svg>
@@ -455,7 +455,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 25 Dec 2026, 01:57:10 (timezone Europe/Kiev) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 25 Dec 2026, 07:20:25 (timezone Europe/Kiev) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
